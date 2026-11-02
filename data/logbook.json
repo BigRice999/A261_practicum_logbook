@@ -241,5 +241,47 @@
             "Documented result of testing."
         ],
         "projectTasks": []
+    },
+
+    {
+        "date": "2026-10-26",
+        "dailyTasks": [
+            "Attended to company’s project revamp prototype briefing meeting by Ms. Tan Siew Ting to gain further understanding about new requirements and the system’s existing problem waiting for enhancement."
+        ],
+        "projectTasks": []
+    },
+    {
+        "date": "2026-10-27",
+        "dailyTasks": [
+            "Attended internal team monthly meeting.",
+            "Studying Next.js for further development."
+        ],
+        "projectTasks": []
+    },
+
+    {
+        "date": "2026-10-28",
+        "dailyTasks": [
+            "Reviewed company’s project revamp prototype system.",
+            "Studying Vite framework for further development."
+        ],
+        "projectTasks": []
+    },
+    {
+        "date": "2026-10-29",
+        "dailyTasks": [
+            "Reviewed company’s project revamp prototype system.", 
+            "Received and reviewed company’s API service provider tools pack."
+        ],
+        "projectTasks": []
+    }, 
+     
+    {
+        "date": "2026-10-30",
+        "dailyTasks": [
+           "Performed functional testing and non-functional testing on company’s developing system due to PHP version update.",
+            "Documented result of testing."
+        ],
+        "projectTasks": []
     }
 ]
