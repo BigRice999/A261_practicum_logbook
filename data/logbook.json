@@ -267,6 +267,7 @@
         ],
         "projectTasks": []
     },
+
     {
         "date": "2026-10-29",
         "dailyTasks": [
@@ -283,5 +284,54 @@
             "Documented result of testing."
         ],
         "projectTasks": []
+    },
+
+    {
+        "date": "2026-11-02",
+        "dailyTasks": [
+           "Learnt to use company’s API service provider tools pack and debug the problem found by using Postman."
+        ],
+        "projectTasks": []
+    },
+
+    {
+        "date": "2026-11-03",
+        "dailyTasks": [
+           "Performed functional testing and non-functional testing on company’s developing system due to PHP version update.",
+           "Fixed the found error and problems above.",
+           "Documented result of testing."
+        ],
+        "projectTasks": []
+    },
+
+    {
+        "date": "2026-11-04",
+        "dailyTasks": [
+           "Performed functional testing and non-functional testing on company’s developing system due to PHP version update.",
+           "Fixed the found error and problems above.",
+           "Documented result of testing."        
+        ],
+        "projectTasks": []
+    },
+
+    {
+        "date": "2026-11-05",
+        "dailyTasks": [
+           "Performed functional testing and non-functional testing on company’s developing system due to PHP version update.",
+           "Fixed the found error and problems above.",
+           "Documented result of testing."        
+        ],
+        "projectTasks": []
+    },
+
+    {
+        "date": "2026-11-06",
+        "dailyTasks": [
+           "Performed functional testing and non-functional testing on company’s developing system due to PHP version update.",
+           "Fixed the found error and problems above.",
+           "Documented result of testing."        
+        ],
+        "projectTasks": []
     }
-]
+
+] 
