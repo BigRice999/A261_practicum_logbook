@@ -332,6 +332,57 @@
            "Documented result of testing."        
         ],
         "projectTasks": []
+    },
+
+    {
+        "date": "2026-11-09",
+        "dailyTasks": [
+           "Performed functional testing and non-functional testing on company’s developing system due to PHP version update.",
+           "Fixed the found error and problems above.",
+           "Documented result of testing."        
+        ],
+        "projectTasks": []
+    },
+
+    {
+        "date": "2026-11-10",
+        "dailyTasks": [
+           "Performed functional testing and non-functional testing on company’s developing system due to PHP version update.",
+           "Fixed the found error and problems above.",
+           "Documented result of testing."        
+        ],
+        "projectTasks": []
+    },
+     
+    {
+        "date": "2026-11-11",
+        "dailyTasks": [
+           "Performed functional testing and non-functional testing on company’s developing system due to PHP version update.",
+           "Fixed the found error and problems above.",
+           "Documented result of testing."        
+        ],
+        "projectTasks": []
+    },
+
+    {
+        "date": "2026-11-12",
+        "dailyTasks": [
+           "Performed functional testing and non-functional testing on company’s developing system due to PHP version update.",
+           "Fixed the found error and problems above.",
+           "Documented result of testing."        
+        ],
+        "projectTasks": []
+    }, 
+    
+    {
+        "date": "2026-11-13",
+        "dailyTasks": [
+           "Performed functional testing and non-functional testing on company’s developing system due to PHP version update.",
+           "Fixed the found error and problems above.",
+           "Documented result of testing.",
+           "Play around on company's latest revamp system prototype. "        
+        ],
+        "projectTasks": []
     }
 
 ] 
