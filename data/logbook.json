@@ -383,6 +383,53 @@
            "Play around on company's latest revamp system prototype. "        
         ],
         "projectTasks": []
+    },
+
+    {
+        "date": "2026-11-16",
+        "dailyTasks": [
+           "Play around on company’s latest revamp system prototype."
+        ],
+        "projectTasks": []
+    },
+
+    {
+        "date": "2026-11-17",
+        "dailyTasks": [
+           "Performed functional testing and non-functional testing on company’s developing system due to PHP version update.",
+           "Fixed the found error and problems above."
+        ],
+        "projectTasks": []
+    },
+
+    {
+        "date": "2026-11-18",
+        "dailyTasks": [
+           "Performed functional testing and non-functional testing on company’s developing system due to PHP version update.",
+           "Fixed the found error and problems above.",
+           "Documented result of testing."        
+        ],
+        "projectTasks": []
+    },
+
+    {
+        "date": "2026-11-19",
+        "dailyTasks": [
+           "Attended technical briefing meeting by Mr. Samuel Cheng to understand company’s future project tasks assignment.",
+           "Play around on the system prototype above."
+        ],
+        "projectTasks": []
+    }, 
+
+    {
+        "date": "2026-11-20",
+        "dailyTasks": [
+        ],
+        "projectTasks": [
+            "Play around on the eNCS system prototype.",
+            "Documented problems to-be-fix of the assigned components from existing UI",
+            "Reviewed source code of the assigned components to understand overall structure."
+        ]
     }
 
 ] 
