@@ -430,6 +430,56 @@
             "Documented problems to-be-fix of the assigned components from existing UI",
             "Reviewed source code of the assigned components to understand overall structure."
         ]
-    }
+    }, 
 
+    {
+        "date": "2026-11-23",
+        "dailyTasks": [
+        ],
+        "projectTasks": [
+            "Play around on the eNCS system prototype.",
+            "Discuss with other team member to confirm business logic details.",
+            "Create Court Room Profile component and programming for frontend logic."
+        ]
+    },
+
+    {
+        "date": "2026-11-24",
+        "dailyTasks": [
+        ],
+        "projectTasks": [
+            "Conduct self-QA on the Court Room Profile component.",
+            "Create Court Location Profile component and programming for frontend logic.",
+            "Conduct self-QA on the Court Location Profile component."
+        ]
+    },
+
+    {
+        "date": "2026-11-25",
+        "dailyTasks": [
+        ],
+        "projectTasks": [
+            "Create Court Category Profile component and programming for frontend logic. ",
+            "Conduct self-QA on the Court Location Profile component."
+        ]
+    },
+
+    {
+        "date": "2026-11-26",
+        "dailyTasks": [
+            "Reviewed source code. "
+        ],
+        "projectTasks": [
+            "Pause development due to UAT on eNCS."
+        ]
+    },
+
+    {
+        "date": "2026-11-27",
+        "dailyTasks": [
+        ],
+        "projectTasks": [
+            "Create Court Sub Type Profile component and programming for frontend logic."
+        ]
+    }
 ] 
