@@ -481,5 +481,57 @@
         "projectTasks": [
             "Create Court Sub Type Profile component and programming for frontend logic."
         ]
+    },
+
+    {
+        "date": "2026-11-30",
+        "dailyTasks": [
+        ],
+        "projectTasks": [
+            "Conduct functional testing on UI by integrate all administrative profile management components to drawer menu.",
+            "Add terminology used in all administrative profile management components into language file.",
+            "Add all administrative profile management components into menu manager."
+        ]
+    },
+
+    {
+        "date": "2026-12-01",
+        "dailyTasks": [
+        ],
+        "projectTasks": [
+            "Create Add & Edit page, pagination, displaying total record, action button and export button for Court Room component."
+        ]
+    },
+
+    {
+        "date": "2026-12-02",
+        "dailyTasks": [
+        ],
+        "projectTasks": [
+            "Enhanced the action functionalities of the Court Room component.",
+            "Create Add & Edit page, pagination, displaying total record, action button and export button for Court Location component.",
+            "Create Add & Edit page, pagination, displaying total record, action button and export button for Case Category component."
+        ]
+    },
+
+    {
+        "date": "2026-12-03",
+        "dailyTasks": [
+        ],
+        "projectTasks": [
+            "Enhanced the action functionalities of the Court Room component.",
+            "Enhanced the action functionalities and refined the UI layout, terminology, and instructional text of the Court Location component.",
+            "Enhanced the action functionalities and refined the UI layout, terminology, and instructional text of the Case Category component."
+        ]
+    },
+
+    {
+        "date": "2026-12-04",
+        "dailyTasks": [
+        ],
+        "projectTasks": [
+            "Enhanced the action functionalities and Officer sub tab of the Court Room component.",
+            "Enhanced the action functionalities of the Case Category component."
+        ]
     }
 ] 
