@@ -11,6 +11,17 @@ document.addEventListener(
 
 let entries = [];
 
+const ENTRY_CATEGORIES = [
+    "working-day",
+    "public-holiday",
+    "taking-leave"
+];
+
+const CATEGORY_STORAGE_KEY =
+    "practicum-logbook-category-overrides";
+
+let categoryOverrides = {};
+
 let practicumStart = null;
 
 let weekOneStart = null;
@@ -53,6 +64,8 @@ async function initialiseLogbook() {
     setupViewSwitch();
 
     setupCalendarNavigation();
+
+    loadCategoryOverrides();
 
 
     try {
@@ -364,9 +377,122 @@ function buildDayCard(
         lbDateKey(date);
 
 
+    const entryMeta =
+        document.createElement(
+            "div"
+        );
+
+
+    entryMeta.className =
+        "weekday-entry-meta";
+
+
+    entryMeta.appendChild(
+        dateCode
+    );
+
+
+    if (entry) {
+
+        const category =
+            getEntryCategory(entry);
+
+
+        card.classList.add(
+            `category-${category}`
+        );
+
+
+        const categorySelect =
+            document.createElement(
+                "select"
+            );
+
+
+        categorySelect.className =
+            "entry-category-select";
+
+
+        categorySelect.setAttribute(
+            "aria-label",
+            `Category for ${lbFormatLongDate(date)}`
+        );
+
+
+        [
+            ["working-day", "Working day"],
+            ["public-holiday", "Public holiday"],
+            ["taking-leave", "Taking leave"]
+        ].forEach(
+            ([value, label]) => {
+
+                const option =
+                    document.createElement(
+                        "option"
+                    );
+
+
+                option.value = value;
+
+                option.textContent = label;
+
+                option.selected =
+                    value === category;
+
+
+                categorySelect.appendChild(
+                    option
+                );
+
+            }
+        );
+
+
+        categorySelect.addEventListener(
+            "change",
+            () => {
+
+                const selectedCategory =
+                    categorySelect.value;
+
+
+                card.classList.remove(
+                    ...ENTRY_CATEGORIES.map(
+                        item =>
+                            `category-${item}`
+                    )
+                );
+
+
+                card.classList.add(
+                    `category-${selectedCategory}`
+                );
+
+
+                entry.category =
+                    selectedCategory;
+
+
+                categoryOverrides[entry.date] =
+                    selectedCategory;
+
+
+                saveCategoryOverrides();
+
+            }
+        );
+
+
+        entryMeta.appendChild(
+            categorySelect
+        );
+
+    }
+
+
     header.append(
         dayBlock,
-        dateCode
+        entryMeta
     );
 
 
@@ -480,6 +606,186 @@ function buildDayCard(
 
 
     return card;
+
+}
+
+
+
+/* ========================================
+   ENTRY CATEGORIES
+======================================== */
+
+function getEntryCategory(entry) {
+
+    const category =
+        categoryOverrides[entry.date]
+        ||
+        entry.category
+        ||
+        "working-day";
+
+
+    if (
+        !ENTRY_CATEGORIES.includes(
+            category
+        )
+    ) {
+
+        console.warn(
+            `Invalid category for logbook entry ${entry.date}: ${category}`
+        );
+
+
+        return "working-day";
+
+    }
+
+
+    return category;
+
+}
+
+
+
+function loadCategoryOverrides() {
+
+    try {
+
+        const savedCategories =
+            localStorage.getItem(
+                CATEGORY_STORAGE_KEY
+            );
+
+
+        if (!savedCategories) {
+            return;
+        }
+
+
+        const parsedCategories =
+            JSON.parse(
+                savedCategories
+            );
+
+
+        if (
+            !parsedCategories
+            ||
+            typeof parsedCategories !== "object"
+            ||
+            Array.isArray(parsedCategories)
+        ) {
+
+            throw new Error(
+                "Saved logbook categories must be an object."
+            );
+
+        }
+
+
+        Object.entries(
+            parsedCategories
+        ).forEach(
+            ([date, category]) => {
+
+                if (
+                    !ENTRY_CATEGORIES.includes(
+                        category
+                    )
+                ) {
+
+                    throw new Error(
+                        `Invalid saved category for ${date}.`
+                    );
+
+                }
+
+            }
+        );
+
+
+        categoryOverrides =
+            parsedCategories;
+
+    }
+
+    catch (error) {
+
+        console.error(
+            "Unable to load saved logbook categories.",
+            error
+        );
+
+
+        showCategoryStorageError();
+
+    }
+
+}
+
+
+
+function saveCategoryOverrides() {
+
+    try {
+
+        localStorage.setItem(
+            CATEGORY_STORAGE_KEY,
+            JSON.stringify(
+                categoryOverrides
+            )
+        );
+
+
+        hideCategoryStorageError();
+
+    }
+
+    catch (error) {
+
+        console.error(
+            "Unable to save logbook category changes.",
+            error
+        );
+
+
+        showCategoryStorageError();
+
+    }
+
+}
+
+
+
+function showCategoryStorageError() {
+
+    const status =
+        document.getElementById(
+            "categoryStorageStatus"
+        );
+
+
+    status.textContent =
+        "Category choices could not be saved or loaded in this browser.";
+
+
+    status.hidden = false;
+
+}
+
+
+
+function hideCategoryStorageError() {
+
+    const status =
+        document.getElementById(
+            "categoryStorageStatus"
+        );
+
+
+    status.textContent = "";
+
+    status.hidden = true;
 
 }
 

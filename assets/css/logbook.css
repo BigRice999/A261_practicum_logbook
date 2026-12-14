@@ -475,6 +475,61 @@
 }
 
 
+.entry-category-legend {
+    display: flex;
+
+    flex-wrap: wrap;
+
+    align-items: center;
+
+    gap: 10px 16px;
+
+    margin: -8px 0 20px;
+
+    color: var(--text-secondary);
+
+    font-size: 0.75rem;
+}
+
+
+.entry-category-legend > span:not(.category-storage-status) {
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 6px;
+}
+
+
+.category-swatch {
+    width: 13px;
+    height: 13px;
+
+    border: 1px solid rgba(16, 24, 40, 0.12);
+
+    border-radius: 4px;
+
+    background: #ffffff;
+}
+
+
+.category-swatch.public-holiday {
+    background: #9cadff;
+}
+
+
+.category-swatch.taking-leave {
+    background: #f1a2e8;
+}
+
+
+.category-storage-status {
+    flex-basis: 100%;
+
+    color: #b42318;
+}
+
+
 .weekday-entry-card {
     overflow: hidden;
 
@@ -485,6 +540,28 @@
     border-radius: 18px;
 
     box-shadow: var(--shadow);
+}
+
+
+.weekday-entry-card.category-public-holiday {
+    background: #eaf5ff;
+}
+
+
+.weekday-entry-card.category-public-holiday
+.weekday-entry-header {
+    background: #e2f1ff;
+}
+
+
+.weekday-entry-card.category-taking-leave {
+    background: #f1eaff;
+}
+
+
+.weekday-entry-card.category-taking-leave
+.weekday-entry-header {
+    background: #eadfff;
 }
 
 
@@ -539,6 +616,43 @@
     color: var(--text-secondary);
 
     font-size: 0.69rem;
+}
+
+
+.weekday-entry-meta {
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: flex-end;
+
+    gap: 8px;
+}
+
+
+.entry-category-select {
+    max-width: 100%;
+
+    border: 1px solid var(--border);
+
+    border-radius: 7px;
+
+    padding: 6px 8px;
+
+    background: #ffffff;
+
+    color: var(--text-secondary);
+
+    font-family: inherit;
+
+    font-size: 0.72rem;
+}
+
+
+.entry-category-select:focus-visible {
+    outline: 2px solid var(--primary);
+
+    outline-offset: 2px;
 }
 
 
@@ -853,5 +967,11 @@
     .weekday-date-code {
         align-self: flex-start;
     }
+
+
+    .weekday-entry-meta {
+        align-items: flex-start;
+    }
+
 
 }
