@@ -514,12 +514,12 @@
 
 
 .category-swatch.public-holiday {
-    background: #9cadff;
+    background: #ffdea8;
 }
 
 
 .category-swatch.taking-leave {
-    background: #f1a2e8;
+    background: #FFF8C4;
 }
 
 
@@ -537,24 +537,34 @@
 
 
 .weekday-entry-card.category-public-holiday {
-    background: #eaf5ff;
+    background: #ffdea8;
 }
 
 
 .weekday-entry-card.category-public-holiday
 .weekday-entry-header {
-    background: #e2f1ff;
+    background: #ffdea8;
+}
+
+
+.weekday-entry-card.category-public-holiday .weekday-entry-header {
+    border-bottom-color: rgba(255, 255, 255, 0.3);
 }
 
 
 .weekday-entry-card.category-taking-leave {
-    background: #f1eaff;
+    background: #FFF8C4;
 }
 
 
 .weekday-entry-card.category-taking-leave
 .weekday-entry-header {
-    background: #eadfff;
+    background: #FFF8C4;
+}
+
+
+.weekday-entry-card.category-taking-leave .weekday-entry-header {
+    border-bottom-color: rgba(255, 255, 255, 0.862);
 }
 
 
@@ -607,9 +617,9 @@
 
     padding: 12px 18px;
 
-    background: #667085;
+    background: #ffffff;
 
-    color: #ffffff;
+    color: var(--text-primary);
 
     text-align: center;
 
@@ -620,23 +630,6 @@
 
 .entry-category-banner strong {
     letter-spacing: 0.04em;
-}
-
-
-.weekday-date-code {
-    flex-shrink: 0;
-
-    padding: 5px 9px;
-
-    background: white;
-
-    border: 1px solid var(--border);
-
-    border-radius: 7px;
-
-    color: var(--text-secondary);
-
-    font-size: 0.69rem;
 }
 
 
@@ -944,11 +937,6 @@
 
     .weekday-task-section {
         padding: 20px 18px;
-    }
-
-
-    .weekday-date-code {
-        align-self: flex-start;
     }
 
 

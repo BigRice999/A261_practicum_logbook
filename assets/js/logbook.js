@@ -366,23 +366,8 @@ function buildDayCard(
     );
 
 
-    const dateCode =
-        document.createElement(
-            "span"
-        );
-
-
-    dateCode.className =
-        "weekday-date-code";
-
-
-    dateCode.textContent =
-        lbDateKey(date);
-
-
-    header.append(
-        dayBlock,
-        dateCode
+    header.appendChild(
+        dayBlock
     );
 
 
@@ -517,6 +502,10 @@ function buildDayCard(
 
         return card;
 
+    }
+
+    if (category !== "working-day") {
+        return card;
     }
 
 

@@ -586,9 +586,61 @@
     },
 
     {
+        "date": "2026-12-18",
+        "category": "taking-leave",
+        "categoryReason": "Personal Matter"    
+    },
+
+    {
+        "date": "2026-12-21",
+        "category": "taking-leave",
+        "categoryReason": "Personal Matter"    
+    },
+
+
+
+
+    {
         "date": "2026-12-25",
         "category": "public-holiday",
-        "categoryReason": "Christmas"    
+        "categoryReason": "Christmas Day"    
+    },
+
+
+    {
+        "date": "2027-01-01",
+        "category": "public-holiday",
+        "categoryReason": "New Year's Day"    
+    },
+
+    {
+        "date": "2027-02-08",
+        "category": "public-holiday",
+        "categoryReason": "Chinese New Year Holiday"    
+    },
+
+    {
+        "date": "2027-02-09",
+        "category": "taking-leave",
+        "categoryReason": "Personal Matter"    
+    },
+
+    {
+        "date": "2027-02-10",
+        "category": "taking-leave",
+        "categoryReason": "Personal Matter"    
+    },
+
+    {
+        "date": "2027-03-10",
+        "category": "public-holiday",
+        "categoryReason": "Hari Raya Aidilfitri Holiday"    
+    },
+
+    {
+        "date": "2027-03-11",
+        "category": "public-holiday",
+        "categoryReason": "Hari Raya Aidilfitri Holiday"    
     }
 
 ] 
