@@ -13,16 +13,9 @@ Web-based practicum logbook developed for recording and presenting internship ac
 
 ## Entry Categories
 
-Each recorded day defaults to **Working day**. Use the category selector on an
-entry card to mark it as a **Public holiday** or **Taking leave**; the card
-changes to a pale blue or pale purple panel. Manual selections are saved in the
-current browser.
-
-To set a category for a new entry in the shared logbook, add a `category`
-property to its object in `data/logbook.json`. Accepted values are
-`working-day`, `public-holiday`, and `taking-leave`; omit the property for a
-working day. Browser selections override the JSON category only in that
-browser.
+Each recorded day defaults to **Working day**. Set a category in
+`data/logbook.json` to show a **Public holiday** or **Taking leave** panel.
+These entries include a centered gray label with white text.
 
 ## Access
 

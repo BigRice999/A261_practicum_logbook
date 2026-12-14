@@ -583,6 +583,12 @@
             "Conduct self-QA on the frontend of Running Number Profile component.",
             "Fix problem and bugs found from for the Running Number Profile component."
         ]
+    },
+
+    {
+        "date": "2026-12-25",
+        "category": "public-holiday",
+        "categoryReason": "Christmas"    
     }
 
 ] 
