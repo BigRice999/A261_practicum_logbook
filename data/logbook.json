@@ -533,5 +533,56 @@
             "Enhanced the action functionalities and Officer sub tab of the Court Room component.",
             "Enhanced the action functionalities of the Case Category component."
         ]
+    }, 
+
+    {
+        "date": "2026-12-07",
+        "dailyTasks": [
+        ],
+        "projectTasks": [
+            "Add sub tabs: Particular, Auto-Schedule, Input Form Layout for Case Sub Type component and programming for frontend logic."
+        ]
+    },
+
+    {
+        "date": "2026-12-08",
+        "dailyTasks": [
+        ],
+        "projectTasks": [
+            "Enhance the UI layout logic for Particular and Auto-Schedule sub tab for Case Sub Type component.",
+            "Conduct self-QA on the frontend of components: Court Room, Court Location, Case Category and Case Sub Type.",
+            "Fix problem and bugs found from the Search and Add page for the components above."
+        ]
+    },
+
+    {
+        "date": "2026-12-09",
+        "dailyTasks": [
+        ],
+        "projectTasks": [
+            "Conduct self-QA on the frontend of components: Court Room, Court Location, Case Category and Case Sub Type.",
+            "Fix problem and bugs found from for the components above."
+        ]
+    },
+
+    {
+        "date": "2026-12-10",
+        "dailyTasks": [
+        ],
+        "projectTasks": [
+            "Create Running Number Profile component and programming for frontend logic. "
+        ]
+    },
+
+    {
+        "date": "2026-12-11",
+        "dailyTasks": [
+        ],
+        "projectTasks": [
+            "Enhanced Running Number Profile component. ",
+            "Conduct self-QA on the frontend of Running Number Profile component.",
+            "Fix problem and bugs found from for the Running Number Profile component."
+        ]
     }
+
 ] 
