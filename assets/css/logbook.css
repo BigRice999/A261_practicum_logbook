@@ -87,7 +87,6 @@
 }
 
 
-
 /* ========================================
    VIEW SWITCH
 ======================================== */
@@ -319,6 +318,13 @@
 }
 
 
+.mini-calendar-header button:disabled {
+    opacity: 0.4;
+
+    cursor: not-allowed;
+}
+
+
 .mini-calendar-weekdays,
 .mini-calendar-grid {
     display: grid;
@@ -376,6 +382,20 @@
     background: var(--primary-light);
 
     color: var(--primary);
+}
+
+
+.mini-calendar-day:disabled {
+    opacity: 0.28;
+
+    cursor: not-allowed;
+}
+
+
+.mini-calendar-day:disabled:hover {
+    background: transparent;
+
+    color: var(--text-secondary);
 }
 
 
@@ -445,23 +465,6 @@
 }
 
 
-.week-number-badge {
-    flex-shrink: 0;
-
-    padding: 9px 14px;
-
-    border-radius: 999px;
-
-    background: var(--primary-light);
-
-    color: var(--primary);
-
-    font-size: 0.78rem;
-    font-weight: 700;
-}
-
-
-
 /* ========================================
    WEEKDAY ENTRY
 ======================================== */
@@ -472,54 +475,6 @@
     flex-direction: column;
 
     gap: 20px;
-}
-
-
-.entry-category-legend {
-    display: flex;
-
-    flex-wrap: wrap;
-
-    align-items: center;
-
-    gap: 10px 16px;
-
-    margin: -8px 0 20px;
-
-    color: var(--text-secondary);
-
-    font-size: 0.75rem;
-}
-
-
-.entry-category-legend > span:not(.category-storage-status) {
-    display: inline-flex;
-
-    align-items: center;
-
-    gap: 6px;
-}
-
-
-.category-swatch {
-    width: 13px;
-    height: 13px;
-
-    border: 1px solid rgba(16, 24, 40, 0.12);
-
-    border-radius: 4px;
-
-    background: #ffffff;
-}
-
-
-.category-swatch.public-holiday {
-    background: #ffdea8;
-}
-
-
-.category-swatch.taking-leave {
-    background: #FFF8C4;
 }
 
 

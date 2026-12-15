@@ -492,6 +492,14 @@ a {
     margin-top: 3px;
 }
 
+
+.footer-watermark {
+    color: rgba(194, 122, 141, 0.72);
+
+    font-weight: 700;
+    letter-spacing: 0.04em;
+}
+
 /* ========================================
    TABLET
 ======================================== */

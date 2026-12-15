@@ -19,6 +19,8 @@ const ENTRY_CATEGORIES = [
 
 let practicumStart = null;
 
+let practicumEnd = null;
+
 let weekOneStart = null;
 
 let selectedWeek = 1;
@@ -42,6 +44,11 @@ async function initialiseLogbook() {
             app.dataset.practicumStart
         );
 
+    practicumEnd =
+        lbCreateDate(
+            app.dataset.practicumEnd
+        );
+
 
     /*
         Week 1 always follows Monday-Friday.
@@ -52,6 +59,13 @@ async function initialiseLogbook() {
 
     weekOneStart =
         lbGetMonday(practicumStart);
+
+    calendarCursor =
+        new Date(
+            practicumStart.getFullYear(),
+            practicumStart.getMonth(),
+            1
+        );
 
 
     setupDrawer();
@@ -79,7 +93,14 @@ async function initialiseLogbook() {
 
 
         entries =
-            await response.json();
+            (await response.json())
+                .filter(entry => {
+                    const date =
+                        lbCreateDate(entry.date);
+
+                    return date >= practicumStart
+                        && date <= practicumEnd;
+                });
 
 
         entries.sort(
@@ -92,9 +113,14 @@ async function initialiseLogbook() {
 
         if (entries.length === 0) {
 
-            showEmptyLogbook();
+            selectedWeek = 1;
 
-            renderCalendar();
+            renderTimeline();
+
+            selectWeek(
+                selectedWeek,
+                false
+            );
 
             return;
 
@@ -211,6 +237,11 @@ function renderWeek() {
             4
         );
 
+    const displayedFriday =
+        friday > practicumEnd
+            ? practicumEnd
+            : friday;
+
 
     /*
         Heading
@@ -221,17 +252,10 @@ function renderWeek() {
     ).textContent =
         `Week ${selectedWeek}`;
 
-
-    document.getElementById(
-        "weekNumberBadge"
-    ).textContent =
-        `Week ${selectedWeek}`;
-
-
     document.getElementById(
         "weekDateRange"
     ).textContent =
-        `${lbFormatShortDate(weekStart)} — ${lbFormatShortDate(friday)}`;
+        `${lbFormatShortDate(weekStart)} — ${lbFormatShortDate(displayedFriday)}`;
 
 
     /*
@@ -258,6 +282,10 @@ function renderWeek() {
                 weekStart,
                 dayIndex
             );
+
+        if (currentDate > practicumEnd) {
+            break;
+        }
 
 
         const dateKey =
@@ -717,20 +745,12 @@ function renderTimeline() {
 
     /*
         Generate every practicum week
-        from Week 1 until latest recorded week.
+        within the configured practicum dates.
     */
-
-    const latestDate =
-        lbCreateDate(
-            entries[
-                entries.length - 1
-            ].date
-        );
-
 
     const latestWeek =
         getPracticumWeek(
-            latestDate
+            practicumEnd
         );
 
 
@@ -1008,6 +1028,31 @@ function renderCalendar() {
             )
         );
 
+    const firstMonth =
+        new Date(
+            practicumStart.getFullYear(),
+            practicumStart.getMonth(),
+            1
+        );
+
+    const lastMonth =
+        new Date(
+            practicumEnd.getFullYear(),
+            practicumEnd.getMonth(),
+            1
+        );
+
+    const currentMonth =
+        new Date(year, month, 1);
+
+    document.getElementById(
+        "previousMonth"
+    ).disabled = currentMonth <= firstMonth;
+
+    document.getElementById(
+        "nextMonth"
+    ).disabled = currentMonth >= lastMonth;
+
 
     /*
         Monday-first calendar.
@@ -1124,6 +1169,10 @@ function renderCalendar() {
         button.textContent =
             day;
 
+        button.disabled =
+            date < practicumStart
+            || date > practicumEnd;
+
 
         const hasEntry =
             entries.some(
@@ -1167,6 +1216,13 @@ function renderCalendar() {
             "click",
             () => {
 
+                if (
+                    date < practicumStart
+                    || date > practicumEnd
+                ) {
+                    return;
+                }
+
                 const week =
                     getPracticumWeek(
                         date
@@ -1209,6 +1265,13 @@ function setupCalendarNavigation() {
             "click",
             () => {
 
+                if (
+                    calendarCursor.getFullYear() === practicumStart.getFullYear()
+                    && calendarCursor.getMonth() === practicumStart.getMonth()
+                ) {
+                    return;
+                }
+
                 calendarCursor =
                     new Date(
                         calendarCursor.getFullYear(),
@@ -1230,6 +1293,13 @@ function setupCalendarNavigation() {
         .addEventListener(
             "click",
             () => {
+
+                if (
+                    calendarCursor.getFullYear() === practicumEnd.getFullYear()
+                    && calendarCursor.getMonth() === practicumEnd.getMonth()
+                ) {
+                    return;
+                }
 
                 calendarCursor =
                     new Date(
@@ -1654,35 +1724,5 @@ function lbFormatTinyDate(
             month: "short"
         }
     ).format(date);
-
-}
-
-
-
-/* ========================================
-   EMPTY LOGBOOK
-======================================== */
-
-function showEmptyLogbook() {
-
-    document.getElementById(
-        "weekTimeline"
-    ).innerHTML =
-        `
-        <div class="no-entry-state">
-            No logbook entries are available yet.
-        </div>
-        `;
-
-
-    document.getElementById(
-        "weekEntryList"
-    ).innerHTML =
-        `
-        <div class="no-entry-state">
-            Add your first record to
-            data/logbook.json.
-        </div>
-        `;
 
 }
