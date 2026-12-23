@@ -586,6 +586,51 @@
     },
 
     {
+        "date": "2026-12-14",
+        "dailyTasks": [
+            "Enhanced e-logbook webpage by adding tags for taking leave and public holiday."
+        ],
+        "projectTasks": [
+            "Conduct self-QA on the frontend of all components.",
+            "Fix problem and bugs found from for the component above."        
+        ]
+    },
+
+    {
+        "date": "2026-12-15",
+        "dailyTasks": [
+            "Enhanced e-logbook webpage by modifying calendar and entry record panel, removing redundant tags and add watermark to the bottom of webpage."
+        ],
+        "projectTasks": [
+            "Conduct self-QA on the frontend of all components. ",
+            "Fix problem and bugs found from for the component above.",
+            "Update /view/list_ajax.php and view/view.php files for all components above to be prepared for backend integration."        
+        ]
+    },
+
+    {
+        "date": "2026-12-16",
+        "dailyTasks": [
+        ],
+        "projectTasks": [
+            "Access to eNCS database on MySQL Workbench.",
+            "Reviewed other relevant component’s source code structure from eNCS and eSyariah system as reference for programming standard class file. ",
+            "Created SQL class for components: Court Location and Case Category."
+        ]
+    },
+
+    {
+        "date": "2026-12-17",
+        "dailyTasks": [
+        ],
+        "projectTasks": [
+            "Reviewed other relevant component’s source code structure from eNCS and eSyariah system as reference for programming standard class file. ",
+            "Continue programming SQL class for components: Court Location and Case Category.",
+            "Created tables in the eNCS database for components: Court Location and Case Category."
+        ]
+    },
+
+    {
         "date": "2026-12-18",
         "category": "taking-leave",
         "categoryReason": "Personal Matter"    
@@ -596,8 +641,6 @@
         "category": "taking-leave",
         "categoryReason": "Personal Matter"    
     },
-
-
 
 
     {
